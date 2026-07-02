@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluit Coffee - Premium Bottled Coffee</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">FLUIT COFFEE</div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#tentang-saya">Tentang Saya</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <img src="logo.jpeg" alt="Logo Fluit Coffee" class="hero-logo">
+            <h2>WE ARE OPEN PRE ORDER</h2>
+            <p>Hadir untuk Menemani Setiap Momen Spesial Anda.</p>
+            <a href="#menu" class="btn">Lihat Menu</a>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <div class="menu-header">
+            <h2>Our Menu</h2>
+            <p>Semua disajikan dingin dalam kemasan botol premium.</p>
+        </div>
+        <div class="menu-container">
+            
+            <div class="menu-category">
+                <h3>COFFEE BLACK</h3>
+                <div class="menu-item">
+                    <span>Pure black</span>
+                    <button onclick="orderKopi('Pure black', '18k')">18k - Pesan</button>
+                </div>
+                <div class="menu-item">
+                    <span>Peach noir</span>
+                    <button onclick="orderKopi('Peach noir', '20k')">20k - Pesan</button>
+                </div>
+                <div class="menu-item">
+                    <span>Sunrise mont - black</span>
+                    <button onclick="orderKopi('Sunrise mont - black', '20k')">20k - Pesan</button>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3>WHITE</h3>
+                <div class="menu-item">
+                    <span>Nusantara aren latte</span>
+                    <button onclick="orderKopi('Nusantara aren latte', '20k')">20k - Pesan</button>
+                </div>
+                <div class="menu-item">
+                    <span>Velvet butterscoth</span>
+                    <button onclick="orderKopi('Velvet butterscoth', '25k')">25k - Pesan</button>
+                </div>
+                <div class="menu-item">
+                    <span>Caramel coast</span>
+                    <button onclick="orderKopi('Caramel coast', '25k')">25k - Pesan</button>
+                </div>
+                <div class="menu-item">
+                    <span>Celtic cream coffee</span>
+                    <button onclick="orderKopi('Celtic cream coffee', '25k')">25k - Pesan</button>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3>NON COFFEE</h3>
+                <div class="menu-item">
+                    <span>Mint matcha</span>
+                    <button onclick="orderKopi('Mint matcha', '25k')">25k - Pesan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang-saya" class="about-section">
+        <div class="about-overlay">
+            <div class="about-content">
+                <h2>The Brewer</h2>
+                <h3>Mas Agung</h3>
+                <p>Berawal dari kecintaan pada seduhan kopi yang pas, Fluit Coffee lahir dari tangan Mas Agung. Kami percaya bahwa kopi yang baik harus bisa dinikmati di mana saja, kapan saja. Itulah mengapa kami meracik kopi botolan rumahan ini dengan biji kopi pilihan dan takaran yang presisi.</p>
+                <p>Setiap botol dibuat dengan teliti, memastikan kesegaran dan karakter rasa tetap terjaga hingga ke tangan Anda.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="contact-section">
+        <h2>Siap untuk memesan?</h2>
+        <p>Melayani pemesanan kopi botol premium untuk berbagai acara Anda.</p>
+        <div class="contact-info">
+            <p><strong>WhatsApp:</strong> 0895-1816-4951</p>
+            <p><strong>Lokasi:</strong> Pemesanan Rumahan (Pre-Order)</p>
+        </div>
+        <button class="btn-wa" onclick="hubungiWA()">Chat via WhatsApp</button>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Fluit Coffee. Meracik dengan hati.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
